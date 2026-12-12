@@ -1,0 +1,51 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html
+{
+    font-size: 62.5%;
+}
+body
+{
+    background-color: hsl(212, 45%, 89%);
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    height: 100vh;
+}
+main
+{
+    background-color: white;
+    text-align: center;
+    border-radius: 1rem;
+    padding: 0.6875rem;
+}
+
+img
+{
+    width: 23rem;
+    height: 23rem;
+    border-radius: 1rem;
+}
+h1{
+    text-wrap: wrap;
+    font-size: 1.7rem;
+    padding-top: 1.5rem;
+}
+footer{
+    padding-top: 1.5rem;
+}
+.attribution 
+{ 
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+.attribution a 
+{ 
+    color: hsl(228, 45%, 44%); 
+}
